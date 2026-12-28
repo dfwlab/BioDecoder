@@ -1,8 +1,11 @@
 # BioDecoder
-
-This repository reproduces the analysis of circulating miRNAs in GSE73002 and three external cohorts. Use the original CPU environment when reproducing published numbers. Recorded versions include Python 3.9.2, PyTorch 2.8.0+cu128, pandas 1.2.4, SciPy 1.6.3 and scikit-learn 0.24.2. The analysis also uses NumPy, imbalanced-learn, Matplotlib, Jupyter/IPython, rpy2 and R with limma. 
+### BioDecoder: A Biologically Interpretable Circulating miRNAs Decoder for Non-Invasive Breast Cancer Diagnosis
+In this study, we developed the miRNA Biological Decoding Path (miBDP) and constructed BioDecoder, a biologically interpretable neural network model for early breast cancer detection. 
 <img width="2172" height="898" alt="图片" src="https://github.com/user-attachments/assets/985b0b16-3314-474a-b507-3df47836d09f" />
 
+## Environment
+Python 3.9.2, PyTorch 2.8.0+cu128, pandas 1.2.4, SciPy 1.6.3 and scikit-learn 0.24.2; 
+The analysis also uses NumPy, imbalanced-learn, Matplotlib, Jupyter/IPython, rpy2 and R with limma. 
 
 ## Inputs and execution
 
