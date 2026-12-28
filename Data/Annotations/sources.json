@@ -1,0 +1,25 @@
+{
+  "hsa_pathway.tsv": {
+    "sha256": "18e0612ca926d9a8cc9a3051f9c4e0178f1b4bea673977afb5c5bbb69814bebf",
+    "bytes": 935917
+  },
+  "ncbiRefSeqLink.txt.gz": {
+    "sha256": "668e02d0c438d1012688cae73018e781135ec895fc58cd86e5e06517a25389f4",
+    "bytes": 12902516
+  },
+  "ncbiRefSeqLink.sql": {
+    "sha256": "b3c34dd5f5f08409816efb8e985051f3e8f6d7a6e4e99782be6cd89c5a8c9c54",
+    "bytes": 2105
+  },
+  "hsa_pathway_names.tsv": {
+    "sha256": "9f7233e5aeb75087a33a265905992ca580f83f263985e5d289559aa089851c3a",
+    "bytes": 22213
+  },
+  "urls": [
+    "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/ncbiRefSeqLink.sql",
+    "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/ncbiRefSeqLink.txt.gz",
+    "https://rest.kegg.jp/link/pathway/hsa",
+    "https://rest.kegg.jp/list/pathway/hsa"
+  ],
+  "recipe": "UCSC hg38 ncbiRefSeqLink rows with NM_ RefSeq, columns id (strip version), locusLinkId and name. KEGG Homo sapiens gene pathway pairs and pathway names, unmodified."
+}
