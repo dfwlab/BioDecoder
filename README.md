@@ -20,6 +20,5 @@ Run each notebook from top to bottom with a fresh kernel, starting in the projec
 | 05-4 | Compare transfer with random initialization using matched inputs and training-subset scaling |
 | 06-1 | Score benign samples, rank pathways and export Cytoscape nodes and edges |
 | 06-2 | Compare layer distances and silhouettes in Test |
-| 99 | Optionally check the rerun against Results/Tables.xlsx and reported AUC labels |
 
 The model comparisons adapt [PASNet](https://github.com/DataX-JieHao/PASNet) and [P-NET](https://github.com/marakeby/pnet_prostate_paper) to the study inputs and shared KEGG topology.
