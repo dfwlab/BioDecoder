@@ -9,7 +9,7 @@ Keep Data, Models, Notebooks and Results together. Supply 4,113 original GSE7300
 Run each notebook from top to bottom with a fresh kernel, starting in the project root or Notebooks directory. Keep `study.py` beside the notebooks. No network access is required. Figures appear inline. Keep Data and Models between steps. They contain generated TSV matrices, model weights, scalers, masks and supporting tables. Results contains article figures, the reference workbook and generated tables.
 
 | Step | Analysis |
-| --- | --- | --- |
+| --- | --- |
 | 01 | Normalize all common probes, split by diagnosis and apply SMOTE to Train only |
 | 02 | Screen probes in Discovery and fit limma with array layout |
 | 03 | Map miRDB predictions with scores ≥80 and test human KEGG enrichment |
