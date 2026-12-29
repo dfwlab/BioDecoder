@@ -1,6 +1,7 @@
 # BioDecoder
-### BioDecoder: A Biologically Interpretable Circulating miRNAs Decoder for Non-Invasive Breast Cancer Diagnosis
+
 In this study, we developed the miRNA Biological Decoding Path (miBDP) and constructed BioDecoder, a biologically interpretable neural network model for early breast cancer detection. 
+
 <img width="2172" height="898" alt="图片" src="https://github.com/user-attachments/assets/985b0b16-3314-474a-b507-3df47836d09f" />
 
 ## Environment
