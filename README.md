@@ -13,11 +13,11 @@ The analysis also uses NumPy, imbalanced-learn, Matplotlib, Jupyter/IPython, rpy
 | --- | --- |
 | 01 | Normalize all common probes, split by diagnosis and apply SMOTE to Train only |
 | 02 | Screen probes in Discovery and fit limma with array layout |
-| 03 | Map miRDB predictions with scores ≥80 and test human KEGG enrichment |
+| 03 | Map miRDB predictions and test human KEGG enrichment |
 | 04 | Select RF on validation AUC and neural checkpoints on validation loss |
 | 05-1 | Align external samples and miRNAs |
 | 05-2 | Direct evaluation and transfer with source scaling |
-| 05-3 | Train KEGG-matched PASNet-57 and P-NET-57 adaptations |
+| 05-3 | Train KEGG-matched PASNet and P-NET adaptations |
 | 05-4 | Compare transfer with random initialization using matched inputs and training-subset scaling |
 | 06-1 | Score benign samples, rank pathways and export Cytoscape nodes and edges |
 | 06-2 | Compare layer distances and silhouettes in Test |
