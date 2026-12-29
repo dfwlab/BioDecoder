@@ -8,11 +8,6 @@ Python 3.9.2, PyTorch 2.8.0+cu128, pandas 1.2.4, SciPy 1.6.3 and scikit-learn 0.
 The analysis also uses NumPy, imbalanced-learn, Matplotlib, Jupyter/IPython, rpy2 and R with limma. 
 
 ## Inputs and execution
-
-Keep Data, Models, Notebooks and Results together. Supply 4,113 original GSE73002 microarray files under `Data/GSE73002_RAW/` with their original filenames ending in `.txt.gz`. Use the same annotation snapshots and processed GEO metadata.
-
-Run each notebook from top to bottom with a fresh kernel, starting in the project root or Notebooks directory. Keep `study.py` beside the notebooks. No network access is required. Figures appear inline. Keep Data and Models between steps. They contain generated TSV matrices, model weights, scalers, masks and supporting tables. Results contains article figures, the reference workbook and generated tables.
-
 | Step | Analysis |
 | --- | --- |
 | 01 | Normalize all common probes, split by diagnosis and apply SMOTE to Train only |
