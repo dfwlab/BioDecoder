@@ -12,7 +12,7 @@ The analysis also uses NumPy, imbalanced-learn, Matplotlib, Jupyter/IPython, rpy
 | Step | Analysis |
 | --- | --- |
 | 01 | Normalize all common probes, split by diagnosis and apply SMOTE to Train only |
-| 02 | Screen probes in Discovery and fit limma with array layout |
+| 02 | Screen probes in Development set and fit limma with array layout |
 | 03 | Map miRDB predictions and test human KEGG enrichment |
 | 04 | Select RF on validation AUC and neural checkpoints on validation loss |
 | 05-1 | Align external samples and miRNAs |
